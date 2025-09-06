@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "Z:\\R1ck7\\Documents\\2025\\09Sep\\d05\\webapi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{22B1D847-D3F0-4A5A-8FFB-7B601A3D066B}|webapi.csproj|z:\\r1ck7\\documents\\2025\\09sep\\d05\\webapi\\webapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{22B1D847-D3F0-4A5A-8FFB-7B601A3D066B}|webapi.csproj|solutionrelative:webapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22B1D847-D3F0-4A5A-8FFB-7B601A3D066B}|webapi.csproj|z:\\r1ck7\\documents\\2025\\09sep\\d05\\webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22B1D847-D3F0-4A5A-8FFB-7B601A3D066B}|webapi.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "webapi",
+              "DocumentMoniker": "Z:\\R1ck7\\Documents\\2025\\09Sep\\d05\\webapi\\webapi.csproj",
+              "RelativeDocumentMoniker": "webapi.csproj",
+              "ToolTip": "Z:\\R1ck7\\Documents\\2025\\09Sep\\d05\\webapi\\webapi.csproj",
+              "RelativeToolTip": "webapi.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-05T21:58:40.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "Z:\\R1ck7\\Documents\\2025\\09Sep\\d05\\webapi\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "Z:\\R1ck7\\Documents\\2025\\09Sep\\d05\\webapi\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T21:47:35.474Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
